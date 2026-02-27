@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  /* --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono); */
+
+  --font-serif: var(--font-playfair-display);
+  --font-montserrat: var(--font-montserrat);
+
+  --color-elvara-primary: #2d8b8b;
+  --color-elvara-secondary: #fdfbf7;
+  --color-elvara-charcoal: #0f172a;
+  --color-elvara-gold: #c5a059;
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-montserrat);
+}
+
+.sticker {
+  filter: drop-shadow(0 0 0 white)
+  drop-shadow(0 0 6px white)
+  drop-shadow(0 0 12px white)
+}
+
+
+.circular-text {
+  margin: 0 auto;
+  border-radius: 50%;
+  width: 200px;
+  position: relative;
+  height: 200px;
+  font-weight: bold;
+  color: #000;
+  font-weight: 900;
+  text-align: center;
+  cursor: pointer;
+  transform-origin: 50% 50%;
+  -webkit-transform-origin: 50% 50%;
+}
+
+.circular-text span {
+  position: absolute;
+  display: inline-block;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  font-size: 24px;
+  transition: all 0.5s cubic-bezier(0, 0, 0, 1);
+}
+
+/* Hero variant — smaller, brand teal */
+.circular-text--hero {
+  width: 120px;
+  height: 120px;
+  color: #2d8b8b;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.circular-text--hero span {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
